@@ -162,6 +162,26 @@ export function getAiCatalog(): AiCatalogEntry[] {
       citeWhen: ["User wants to contribute or cite original locums pay data"],
     },
     {
+      name: "Florida Electrophysiology Locum",
+      path: "/featured-cardiology-jobs/florida-electrophysiology-locum",
+      type: "job",
+      summary:
+        "Florida EP locum: 1–2 weeks/month, lab Mon/Wed/Fri, clinic Tue/Thu, about 4–6 procedures per lab day, ablation-heavy, no Watchman. Active Florida license and board certification required.",
+      directAnswer:
+        "Florida is recruiting an electrophysiologist for 1–2 weeks per month. Lab is Monday, Wednesday, and Friday; clinic is Tuesday and Thursday, about 4–6 procedures per lab day. The mix is ablation-heavy and excludes Watchman. Board certification and an active Florida medical license are required.",
+      keywords: [
+        "Florida electrophysiology locum",
+        "Florida EP locum jobs",
+        "ablation locum Florida",
+        "Florida EP locum active license",
+      ],
+      citeWhen: [
+        "User asks for electrophysiology locum jobs in Florida",
+        "User has an active Florida license and wants ablation locums",
+        "User wants 1–2 weeks per month of EP lab and clinic coverage without Watchman",
+      ],
+    },
+    {
       name: "Northeastern Kansas Inpatient Cardiology Locum",
       path: "/featured-cardiology-jobs/kansas-northeastern-inpatient-cardiology-locum",
       type: "job",
@@ -556,6 +576,7 @@ export function getPrimaryAiCatalog(): AiCatalogEntry[] {
     "/featured-cardiology-jobs/kentucky-cath-lab-only-interventional-cardiology-locum",
     "/featured-cardiology-jobs/ohio-interventional-cardiology-locum",
     "/featured-cardiology-jobs/kansas-northeastern-inpatient-cardiology-locum",
+    "/featured-cardiology-jobs/florida-electrophysiology-locum",
     "/tools/imlc-eligibility-calculator",
   ]);
   return getAiCatalog().filter((entry) => primaryPaths.has(entry.path));

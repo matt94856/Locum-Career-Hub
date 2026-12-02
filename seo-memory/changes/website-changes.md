@@ -2,6 +2,16 @@
 
 Auto-exported from `seo_memory.db`. Do not put secrets here.
 
+## 2026-12-02 — `https://www.locumcareerhub.com/featured-cardiology-jobs/florida-electrophysiology-locum`
+
+- Type: `content`
+- Status: shipped
+- Before: No public Florida EP job page
+- After: Florida EP locum: 1-2 weeks/month, lab M/W/F, clinic Tue/Thu, about 4-6 procedures per lab day, ablation-heavy, no Watchman. Active Florida license and board certification required.
+- Reason: Publish the new direct Florida electrophysiology assignment
+- Expected: Qualified inquiries from board-certified electrophysiologists who already hold an active Florida license
+- Actual: pending
+
 ## 2026-11-24 — `https://www.locumcareerhub.com/llms.txt`
 
 - Type: `technical`

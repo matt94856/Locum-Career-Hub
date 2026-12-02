@@ -81,6 +81,9 @@ export default function EpCardiologyLocumsPayPage() {
             <Button href="/locum-jobs/cardiology/electrophysiology" variant="secondary">
               EP jobs
             </Button>
+            <Button href="/featured-cardiology-jobs/florida-electrophysiology-locum" variant="secondary">
+              Florida EP locum
+            </Button>
             <Button href="/physician-opportunities#lead-form" variant="secondary">
               Request matches
             </Button>
@@ -140,6 +143,9 @@ export default function EpCardiologyLocumsPayPage() {
             </div>
             <div className="rounded-3xl border border-slate-200 bg-white p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand-700">More pay context</p>
+              <Link href="/featured-cardiology-jobs/florida-electrophysiology-locum" className="mt-3 block text-sm font-semibold text-brand-700 hover:underline">
+                Florida EP locum (active FL license)
+              </Link>
               <Link href="/locum-jobs/cardiology/electrophysiology" className="mt-3 block text-sm font-semibold text-brand-700 hover:underline">
                 Electrophysiology locum jobs
               </Link>

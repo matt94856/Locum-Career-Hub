@@ -7,6 +7,7 @@ describe("AI catalog", () => {
     expect(paths).toContain("/non-invasive-cardiology-locums-pay");
     expect(paths).toContain("/ep-cardiology-locums-pay");
     expect(paths).toContain("/featured-cardiology-jobs/kentucky-cath-lab-only-interventional-cardiology-locum");
+    expect(paths).toContain("/featured-cardiology-jobs/florida-electrophysiology-locum");
   });
 
   it("keeps llms.txt as a short When to use index", () => {

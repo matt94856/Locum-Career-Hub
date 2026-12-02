@@ -125,6 +125,9 @@ export default async function SpecialtyStateLocumPage({
             </Button>
             {specialtySlug === "electrophysiology" ? (
               <>
+                <Button href="/featured-cardiology-jobs/florida-electrophysiology-locum" variant="secondary" className="justify-center">
+                  Florida EP locum · FL license →
+                </Button>
                 <Button href="/ep-cardiology-locums-pay" variant="secondary" className="justify-center">
                   EP locums pay guide →
                 </Button>

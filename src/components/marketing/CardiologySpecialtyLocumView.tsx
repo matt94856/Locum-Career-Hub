@@ -197,6 +197,13 @@ export function CardiologySpecialtyLocumView({ specialty }: { specialty: Cardiol
             {specialty.pathSlug === "electrophysiology" ? (
               <p className="text-sm text-slate-600">
                 Also see the{" "}
+                <Link
+                  href="/featured-cardiology-jobs/florida-electrophysiology-locum"
+                  className="font-semibold text-brand-700 hover:underline"
+                >
+                  Florida EP locum
+                </Link>
+                {" "}(1–2 weeks/month, ablations, active FL license), the{" "}
                 <Link href="/ep-cardiology-locums-pay" className="font-semibold text-brand-700 hover:underline">
                   EP locums pay arcade
                 </Link>

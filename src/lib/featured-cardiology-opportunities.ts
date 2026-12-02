@@ -1,5 +1,6 @@
 import { OPEN_JOB_OPPORTUNITIES } from "@/lib/open-jobs";
 import { BATON_ROUGE_NONINVASIVE_LOCUM } from "@/lib/open-jobs/baton-rouge";
+import { FLORIDA_EP_LOCUM } from "@/lib/open-jobs/florida-ep";
 import { KANSAS_NORTHEASTERN_INPATIENT_LOCUM } from "@/lib/open-jobs/kansas-ne-inpatient";
 import { KENTUCKY_CATH_LAB_ONLY_IC_LOCUM } from "@/lib/open-jobs/kentucky-ic";
 
@@ -85,6 +86,7 @@ export const AVAILABILITY_INQUIRY_CTA =
   "Contact Locum Career Hub to see if this is still available";
 
 const HANDWRITTEN_CARDIOLOGY_OPPORTUNITIES: FeaturedCardiologyOpportunity[] = [
+  FLORIDA_EP_LOCUM,
   BATON_ROUGE_NONINVASIVE_LOCUM,
   KENTUCKY_CATH_LAB_ONLY_IC_LOCUM,
   KANSAS_NORTHEASTERN_INPATIENT_LOCUM,

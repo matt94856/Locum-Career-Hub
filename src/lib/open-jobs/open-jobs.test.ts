@@ -3,6 +3,25 @@ import { FEATURED_CARDIOLOGY_OPPORTUNITIES } from "@/lib/featured-cardiology-opp
 import { OPEN_JOB_DRAFTS } from "@/lib/open-jobs";
 
 describe("open cardiology job pages", () => {
+  it("posts a Florida EP locum that requires an active FL license and board certification", () => {
+    const job = FEATURED_CARDIOLOGY_OPPORTUNITIES.find(
+      (item) => item.slug === "florida-electrophysiology-locum",
+    );
+    expect(job?.state).toBe("Florida");
+    expect(job?.formSpecialty).toBe("Electrophysiology");
+    expect(job?.metaTitle.length).toBeLessThanOrEqual(52);
+    expect(job?.h1.toLowerCase()).toContain("electrophysiology");
+    expect(job?.directAnswer.toLowerCase()).toMatch(/active florida medical license/);
+    expect(job?.directAnswer.toLowerCase()).toMatch(/board certification/);
+    expect(job?.directAnswer.toLowerCase()).toMatch(/watchman/);
+    expect(job?.directAnswer.toLowerCase()).toMatch(/1.?2 weeks/);
+    expect(job?.schedule.toLowerCase()).toMatch(/monday/);
+    expect(job?.compensation).toBeUndefined();
+    expect(job?.city).toBeUndefined();
+    expect(job?.faqs.some((faq) => /florida license/i.test(faq.q))).toBe(true);
+    expect(job?.faqs.some((faq) => /watchman/i.test(faq.q))).toBe(true);
+  });
+
   it("posts a Kentucky cath-lab-only IC locum with no general cardiology", () => {
     const job = FEATURED_CARDIOLOGY_OPPORTUNITIES.find(
       (item) => item.slug === "kentucky-cath-lab-only-interventional-cardiology-locum",

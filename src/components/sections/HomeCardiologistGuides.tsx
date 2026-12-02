@@ -150,6 +150,10 @@ export function HomeCardiologistGuides() {
               Ohio IC locum →
             </Link>
             {" · "}
+            <Link className="font-semibold text-brand-700 hover:underline" href="/featured-cardiology-jobs/florida-electrophysiology-locum">
+              Florida EP locum →
+            </Link>
+            {" · "}
             <Link className="font-semibold text-brand-700 hover:underline" href="/locum-jobs/cardiology/cardiac-imaging">
               Cardiac imaging locums →
             </Link>

@@ -186,6 +186,11 @@ export const FEATURED_PROOF = {
     title: "Kentucky cath lab only IC locum",
     detail: "Cath-lab-only interventional locum — no general cardiology clinic, rounding, or consults. KY license or IMLC.",
   },
+  floridaEp: {
+    href: "/featured-cardiology-jobs/florida-electrophysiology-locum",
+    title: "Florida EP locum",
+    detail: "1–2 weeks/month ablation-heavy EP: lab M/W/F, clinic Tue/Thu. Active FL license and board certification required. No Watchman.",
+  },
 } as const;
 
 export function featuredProofForSpecialty(pathSlug: string) {
@@ -197,6 +202,9 @@ export function featuredProofForSpecialty(pathSlug: string) {
   }
   if (pathSlug === "interventional") {
     return [FEATURED_PROOF.kentucky, FEATURED_PROOF.ohio];
+  }
+  if (pathSlug === "electrophysiology") {
+    return [FEATURED_PROOF.floridaEp];
   }
   return [];
 }

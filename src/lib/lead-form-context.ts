@@ -156,6 +156,22 @@ export function thankYouReadingLinks(pagePath?: string | null, careerStage?: Car
       },
     ];
   }
+  if (pagePath.includes("featured-cardiology-jobs/florida-electrophysiology")) {
+    return [
+      {
+        href: "/locum-tenens-jobs/florida/electrophysiology",
+        title: "Florida electrophysiology locum jobs",
+      },
+      {
+        href: "/ep-cardiology-locums-pay",
+        title: "EP cardiology locums pay",
+      },
+      {
+        href: "/locum-jobs/cardiology/electrophysiology",
+        title: "Electrophysiology locum jobs",
+      },
+    ];
+  }
   if (pagePath.includes("featured-cardiology-jobs/kentucky-cath-lab-only")) {
     return [
       {
