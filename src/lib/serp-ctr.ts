@@ -203,7 +203,7 @@ export function buildCardiologySpecialtySerpMetadata(spec: {
 }): Metadata {
   const titleOverride: Record<string, string> = {
     "cardiac-imaging": "Locum Cardiac Imaging Fellowship Jobs | Attendings",
-    electrophysiology: "EP Locum Jobs | Ablation, Devices & Call",
+    electrophysiology: "Electrophysiology Locums | Ablation & Devices",
     general: "General Cardiology Locum Jobs | Consult & Clinic",
     interventional: "Interventional Cardiology Locum Jobs | STEMI",
   };
@@ -416,14 +416,14 @@ export function buildSalaryEstimatorSerpMetadata(
   return buildSerpMetadata({
     title: isLegacyToolsPath
       ? "Cardiologist Locum Salary Calculator | Free Range"
-      : "Locum Tenens Income Calculator for Cardiologists",
+      : "Cardiologist Locums Pay Calculator | Daily Rates",
     description: buildSerpDescription({
       hook: isLegacyToolsPath
         ? "Estimate cardiologist locum salary ranges by shifts, weeks, and blended hourly bands."
-        : "Calculate cardiologist locums income by specialty, schedule, licenses, travel, and assignment style.",
+        : "Cardiologist locums pay calculator for daily rates by specialty, schedule, licenses, and travel.",
       proof: isLegacyToolsPath
         ? "Illustrative gross math with disclaimers—not a quote or tax plan."
-        : "Personalized fit score, income scenarios, and career comparison—not a generic pay table.",
+        : "Personalized fit score and income scenarios—not a generic pay table.",
       cta: isLegacyToolsPath
         ? "Run the estimator, then request real cardiology matches."
         : "Build your free earning report in under 2 minutes.",

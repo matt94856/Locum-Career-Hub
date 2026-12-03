@@ -7,14 +7,14 @@ import { AiCitePanel } from "@/components/seo/AiCitePanel";
 import { AI_ENTITY } from "@/lib/ai-seo/catalog";
 
 const ABOUT_DESC =
-  "Meet the cardiologist-only locum recruiting team at Locum Career Hub—transparent call expectations, credentialing clarity, and career tools built for MD/DO cardiologists.";
+  "A cardiologist-only recruiter for quality locum assignments. MD/DO cardiologists only, not a multi-specialty agency.";
 
 export const metadata: Metadata = {
-  title: "About Our Cardiology Locum Recruiters",
+  title: "Quality Cardiology Locum Recruiters | MD/DO",
   description: ABOUT_DESC,
   alternates: { canonical: "/about" },
   ...socialShareMetadata({
-    title: "About Our Cardiology Locum Recruiters | Locum Career Hub",
+    title: "Quality Cardiology Locum Recruiters | MD/DO | Locum Career Hub",
     description: ABOUT_DESC,
     path: "/about",
   }),

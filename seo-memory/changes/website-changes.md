@@ -2,6 +2,36 @@
 
 Auto-exported from `seo_memory.db`. Do not put secrets here.
 
+## 2026-12-03 — `https://www.locumcareerhub.com/locum-jobs/cardiology/electrophysiology`
+
+- Type: `title`
+- Status: shipped
+- Before: EP Locum Jobs | Ablation, Devices & Call
+- After: Electrophysiology Locums | Ablation & Devices
+- Reason: Query electrophysiology locums has 136 impressions at position 37 and Google is showing the homepage
+- Expected: EP hub becomes the URL for electrophysiology locums
+- Actual: pending
+
+## 2026-12-03 — `https://www.locumcareerhub.com/about`
+
+- Type: `title`
+- Status: shipped
+- Before: About Our Cardiology Locum Recruiters
+- After: Quality Cardiology Locum Recruiters | MD/DO
+- Reason: 87 impressions at position 2.7 and 0 clicks for the quality-recruiter query
+- Expected: Clicks from recruiter-intent queries that already rank on page 1
+- Actual: pending
+
+## 2026-12-03 — `https://www.locumcareerhub.com/cardiologist-locums-calculator`
+
+- Type: `title`
+- Status: shipped
+- Before: Locum Tenens Income Calculator for Cardiologists
+- After: Cardiologist Locums Pay Calculator | Daily Rates
+- Reason: 350 impressions at position 12.4 with 0.29% CTR
+- Expected: Higher CTR from cardiologist locums pay queries
+- Actual: pending
+
 ## 2026-12-02 — `https://www.locumcareerhub.com/featured-cardiology-jobs/florida-electrophysiology-locum`
 
 - Type: `content`

@@ -111,7 +111,7 @@ export function HomeCardiologistGuides() {
             </Link>
             {" · "}
             <Link className="font-semibold text-brand-700 hover:underline" href="/locum-jobs/cardiology/electrophysiology">
-              EP locums →
+              Electrophysiology locums →
             </Link>
             {" · "}
             <Link className="font-semibold text-brand-700 hover:underline" href="/locum-tenens-jobs/new-york/electrophysiology">
